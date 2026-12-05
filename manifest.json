@@ -1,7 +1,19 @@
 {
   "schema": 1,
-  "updated": "2026-12-05T20:43:51.704Z",
+  "updated": "2026-12-05T21:41:14.186Z",
   "builds": [
+    {
+      "version": "2.0.5",
+      "channel": "stable",
+      "mc": [
+        "*"
+      ],
+      "url": "https://raw.githubusercontent.com/zvryyy/essential-client-updates/main/builds/EssentialClient-2.0.5.dll",
+      "sha256": "37357b3544ad4be49505597a3c9bd667f487aa92c2289fc0c4e1fad68f1d0c20",
+      "size": 2885120,
+      "notes": "No more 60 FPS cap in the menu, inventory or chat. Hitbox: crouching players keep their box, red for every player in your reach, new Reach slider, edges hide exactly behind players and blocks, no see-through flash. Lighter Hide Behind Models, smoother menu and a quieter launcher while you play.",
+      "date": "2026-12-05T21:41:14.039Z"
+    },
     {
       "version": "2.0.4",
       "channel": "stable",
@@ -316,9 +328,9 @@
     }
   ],
   "launcher": {
-    "version": "2.0.4",
-    "url": "https://github.com/zvryyy/essential-client-updates/releases/download/launcher-2.0.4/Essential-Client-2.0.4.exe",
-    "sha256": "f5994e7fd063ee7f7fbe92910dbe5a35e88f004065670eb97032d1ec6bc4a955",
-    "size": 112371052
+    "version": "2.0.5",
+    "url": "https://github.com/zvryyy/essential-client-updates/releases/download/launcher-2.0.5/Essential-Client-2.0.5.exe",
+    "sha256": "0fa0c353c71ccc78d77695ed18095caf86cb69d78bd09f52b9d1f3cd1b20042a",
+    "size": 112374533
   }
 }
