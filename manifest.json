@@ -1,7 +1,19 @@
 {
   "schema": 1,
-  "updated": "2026-11-28T14:43:23.124Z",
+  "updated": "2026-12-05T02:06:40.100Z",
   "builds": [
+    {
+      "version": "2.0.2",
+      "channel": "stable",
+      "mc": [
+        "*"
+      ],
+      "url": "https://raw.githubusercontent.com/zvryyy/essential-client-updates/main/builds/EssentialClient-2.0.2.dll",
+      "sha256": "e615d3d435f94c1164340ddabc787d7ba604bcbadf6e154c4bc1f087e7e34dfd",
+      "size": 2842624,
+      "notes": "2.0.2 - new look for the launcher and the in-game menu with a menu size slider, pick any client version, one Hitboxes module, armor and effect pictures follow your resource packs, Spotify album art. FPS Mode, VSync Off and High Priority stay free and are stronger with Premium. Premium adds cosmetics only you see and a Performance preset. Premium codes last 2 months.",
+      "date": "2026-12-05T02:06:39.947Z"
+    },
     {
       "version": "2.0.1",
       "channel": "stable",
@@ -280,9 +292,9 @@
     }
   ],
   "launcher": {
-    "version": "2.0.1",
-    "url": "https://github.com/zvryyy/essential-client-updates/releases/download/launcher-2.0.1/Essential-Client-2.0.1.exe",
-    "sha256": "3e2356d0ed96ffa862a297018cf146d08b4fb9bec608a450586d2ac0b945779a",
-    "size": 112289581
+    "version": "2.0.2",
+    "url": "https://github.com/zvryyy/essential-client-updates/releases/download/launcher-2.0.2/Essential-Client-2.0.2.exe",
+    "sha256": "64d15b09481acdd558b771e32b5195ddf9fd5be1e01dd7a337564d3c6257791c",
+    "size": 112327725
   }
 }
