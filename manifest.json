@@ -1,7 +1,19 @@
 {
   "schema": 1,
-  "updated": "2026-12-05T02:06:40.100Z",
+  "updated": "2026-12-05T14:17:44.213Z",
   "builds": [
+    {
+      "version": "2.0.3",
+      "channel": "stable",
+      "mc": [
+        "*"
+      ],
+      "url": "https://raw.githubusercontent.com/zvryyy/essential-client-updates/main/builds/EssentialClient-2.0.3.dll",
+      "sha256": "155184f80eeba3745f88607bda803c9100b7bb6f3c41954a5fed1a8feabca63f",
+      "size": 2845184,
+      "notes": "Zoom now truly magnifies with no FOV change. Hitbox is a fair client overlay behind skins and blocks that changes colour when a player is in reach, no resource pack needed. Every module starts plain. Fixes: settings no longer reset after a relaunch, tab list retries instead of switching off, a new Fast Inventory cursor option. Premium: new in-game HUD styles (Glass, Outline, Solid) and a cosmetics colour glow-up.",
+      "date": "2026-12-05T14:17:44.048Z"
+    },
     {
       "version": "2.0.2",
       "channel": "stable",
@@ -292,9 +304,9 @@
     }
   ],
   "launcher": {
-    "version": "2.0.2",
-    "url": "https://github.com/zvryyy/essential-client-updates/releases/download/launcher-2.0.2/Essential-Client-2.0.2.exe",
-    "sha256": "64d15b09481acdd558b771e32b5195ddf9fd5be1e01dd7a337564d3c6257791c",
-    "size": 112327725
+    "version": "2.0.3",
+    "url": "https://github.com/zvryyy/essential-client-updates/releases/download/launcher-2.0.3/Essential-Client-2.0.3.exe",
+    "sha256": "dfdeb92a8fbf5f830ffb38d482a0edc229161cf2d659943e1e8d4d1d3c227378",
+    "size": 112328060
   }
 }
