@@ -1,7 +1,19 @@
 {
   "schema": 1,
-  "updated": "2026-12-05T14:17:44.213Z",
+  "updated": "2026-12-05T20:43:51.704Z",
   "builds": [
+    {
+      "version": "2.0.4",
+      "channel": "stable",
+      "mc": [
+        "*"
+      ],
+      "url": "https://raw.githubusercontent.com/zvryyy/essential-client-updates/main/builds/EssentialClient-2.0.4.dll",
+      "sha256": "e33be72904b72e0d7faf5703f11bedb0473a2afb6ca732f3e5cbc6d43712e1d5",
+      "size": 2880000,
+      "notes": "Sharp zoom that really zooms in. Hitbox only shows the edges you would really see. New Waypoints (J) and Chunk Borders. Fixes: DirectX 12 crash, stuck key binds, potion icons with the HUD hidden, crosshair colour picker, config rename buttons, broken default config. Premium: cosmetics rebuilt with movement, 9 new items including Cape, first-person sleeves, new Fancy Renderers, and premium unlocks without a restart.",
+      "date": "2026-12-05T20:43:51.416Z"
+    },
     {
       "version": "2.0.3",
       "channel": "stable",
@@ -304,9 +316,9 @@
     }
   ],
   "launcher": {
-    "version": "2.0.3",
-    "url": "https://github.com/zvryyy/essential-client-updates/releases/download/launcher-2.0.3/Essential-Client-2.0.3.exe",
-    "sha256": "dfdeb92a8fbf5f830ffb38d482a0edc229161cf2d659943e1e8d4d1d3c227378",
-    "size": 112328060
+    "version": "2.0.4",
+    "url": "https://github.com/zvryyy/essential-client-updates/releases/download/launcher-2.0.4/Essential-Client-2.0.4.exe",
+    "sha256": "f5994e7fd063ee7f7fbe92910dbe5a35e88f004065670eb97032d1ec6bc4a955",
+    "size": 112371052
   }
 }
