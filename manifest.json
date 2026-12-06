@@ -1,7 +1,19 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T13:02:05.264Z",
+  "updated": "2026-12-06T15:08:58.211Z",
   "builds": [
+    {
+      "version": "2.0.8",
+      "channel": "stable",
+      "mc": [
+        "*"
+      ],
+      "url": "https://raw.githubusercontent.com/zvryyy/essential-client-updates/main/builds/EssentialClient-2.0.8.dll",
+      "sha256": "c6ead9cc71498dbb501de6f53a37e6b641c88d1c3ba2d62495eb85ffef63e17e",
+      "size": 2854912,
+      "notes": "Crosshair and Hitbox now change colour at the same moment: when your crosshair is on a player or mob that is in your reach, so you know your hit lands. The crosshair always does this now (the Target Highlight switch is gone) and both colours are called Can Hit Color; a centre dot changes with it. The change always shows: if your crosshair, crosshair picture or hitbox already looks like its Can Hit Color, it turns white or red instead. The crosshair uses the Hitbox Reach setting and your real eye height, also when you crouch, and invisible players do not light up. Old setups are fixed once by themselves, Color everything leaves the crosshair's own colour alone, and the white flash on a landed hit is now its own switch, Flash On Hit (kept on if you used Target Highlight).",
+      "date": "2026-12-06T15:08:58.075Z"
+    },
     {
       "version": "2.0.7",
       "channel": "stable",
@@ -352,9 +364,9 @@
     }
   ],
   "launcher": {
-    "version": "2.0.7",
-    "url": "https://github.com/zvryyy/essential-client-updates/releases/download/launcher-2.0.7/Essential-Client-2.0.7.exe",
-    "sha256": "c9cfc2eca91209f870cfdce682284dcfe378a2b3568833f09ee39d4ee7929732",
-    "size": 112386890
+    "version": "2.0.8",
+    "url": "https://github.com/zvryyy/essential-client-updates/releases/download/launcher-2.0.8/Essential-Client-2.0.8.exe",
+    "sha256": "5c734aaa6768bc475f54f93604dfd699f8510c31fde49dcd44c431c28ec0f259",
+    "size": 112383576
   }
 }
