@@ -1,7 +1,19 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T15:08:58.211Z",
+  "updated": "2026-12-06T19:11:01.221Z",
   "builds": [
+    {
+      "version": "2.0.9",
+      "channel": "stable",
+      "mc": [
+        "*"
+      ],
+      "url": "https://raw.githubusercontent.com/zvryyy/essential-client-updates/main/builds/EssentialClient-2.0.9.dll",
+      "sha256": "ae4b48afb1e18f859ec85dfca548bfa80b1b4685871e4682ff74ffd47cf4205a",
+      "size": 2856448,
+      "notes": "Crosshair and Hitbox now measure reach the way the game does: from your eye, along your aim, to the spot your crosshair is on, with the real Bedrock limit of 2.9 blocks. Aiming at the feet of someone whose box looks close no longer lights them up when the hit would miss. Your Reach setting moves from 3 to 2.9 by itself (a reach you picked yourself is kept), the hitbox now starts at the feet instead of sinking into the floor, and Reach Display measures your hits the same way.",
+      "date": "2026-12-06T19:11:01.089Z"
+    },
     {
       "version": "2.0.8",
       "channel": "stable",
@@ -364,9 +376,9 @@
     }
   ],
   "launcher": {
-    "version": "2.0.8",
-    "url": "https://github.com/zvryyy/essential-client-updates/releases/download/launcher-2.0.8/Essential-Client-2.0.8.exe",
-    "sha256": "5c734aaa6768bc475f54f93604dfd699f8510c31fde49dcd44c431c28ec0f259",
-    "size": 112383576
+    "version": "2.0.9",
+    "url": "https://github.com/zvryyy/essential-client-updates/releases/download/launcher-2.0.9/Essential-Client-2.0.9.exe",
+    "sha256": "4c4064159c071004992a9f66a889d614c60a761d834e2741f504800fbb0e5bb9",
+    "size": 112387531
   }
 }
