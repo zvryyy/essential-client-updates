@@ -1,7 +1,19 @@
 {
   "schema": 1,
-  "updated": "2026-12-05T21:41:14.186Z",
+  "updated": "2026-12-06T00:17:27.807Z",
   "builds": [
+    {
+      "version": "2.0.6",
+      "channel": "stable",
+      "mc": [
+        "*"
+      ],
+      "url": "https://raw.githubusercontent.com/zvryyy/essential-client-updates/main/builds/EssentialClient-2.0.6.dll",
+      "sha256": "82ad46e18d14efa3cab8cfbf929593d992fdacaccaf7731728a32f6eba24ab4a",
+      "size": 2845184,
+      "notes": "Hitbox now works like the block outline: only the edges you would really see, and any part with a block or another player in front of it is hidden, also on DirectX 12. One fixed look: the resource pack style, Show Back Edges and Hide Behind Models are gone. Fixes: the bottom line no longer blinks for players on paths, farmland, mud or soul sand, boxes no longer take a second to appear on some DirectX 11 PCs, Hitbox says why when it can't work on your Minecraft version, and less background work while you play.",
+      "date": "2026-12-06T00:17:27.570Z"
+    },
     {
       "version": "2.0.5",
       "channel": "stable",
@@ -328,9 +340,9 @@
     }
   ],
   "launcher": {
-    "version": "2.0.5",
-    "url": "https://github.com/zvryyy/essential-client-updates/releases/download/launcher-2.0.5/Essential-Client-2.0.5.exe",
-    "sha256": "0fa0c353c71ccc78d77695ed18095caf86cb69d78bd09f52b9d1f3cd1b20042a",
-    "size": 112374533
+    "version": "2.0.6",
+    "url": "https://github.com/zvryyy/essential-client-updates/releases/download/launcher-2.0.6/Essential-Client-2.0.6.exe",
+    "sha256": "cbed0eb67f823f63282ae74beb17df009a04157006130a4e591204d7d11074ad",
+    "size": 112380238
   }
 }
