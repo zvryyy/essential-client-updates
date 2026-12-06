@@ -1,7 +1,19 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T19:11:01.221Z",
+  "updated": "2026-12-06T23:36:52.177Z",
   "builds": [
+    {
+      "version": "2.0.10",
+      "channel": "stable",
+      "mc": [
+        "*"
+      ],
+      "url": "https://raw.githubusercontent.com/zvryyy/essential-client-updates/main/builds/EssentialClient-2.0.10.dll",
+      "sha256": "cbd639ed94adf61caa5ff3793a93be416b6fa5d14fdffac907dad72ee9431cf0",
+      "size": 2856960,
+      "notes": "New Hide Scoreboard switch in Game HUD Tweaks: it hides the scoreboard on the right side of the screen and applies the next time you start the game. The Item Visuals status line now says the glint color changes at once.",
+      "date": "2026-12-06T23:36:51.922Z"
+    },
     {
       "version": "2.0.9",
       "channel": "stable",
@@ -376,9 +388,9 @@
     }
   ],
   "launcher": {
-    "version": "2.0.9",
-    "url": "https://github.com/zvryyy/essential-client-updates/releases/download/launcher-2.0.9/Essential-Client-2.0.9.exe",
-    "sha256": "4c4064159c071004992a9f66a889d614c60a761d834e2741f504800fbb0e5bb9",
-    "size": 112387531
+    "version": "2.0.10",
+    "url": "https://github.com/zvryyy/essential-client-updates/releases/download/launcher-2.0.10/Essential-Client-2.0.10.exe",
+    "sha256": "38ef01f574b399741bafe7ecd44702fcf8b51dd07a13f1825fe2eb8cd0188027",
+    "size": 112372496
   }
 }
