@@ -1,7 +1,19 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T00:17:27.807Z",
+  "updated": "2026-12-06T13:02:05.264Z",
   "builds": [
+    {
+      "version": "2.0.7",
+      "channel": "stable",
+      "mc": [
+        "*"
+      ],
+      "url": "https://raw.githubusercontent.com/zvryyy/essential-client-updates/main/builds/EssentialClient-2.0.7.dll",
+      "sha256": "bf22caaefceafd6eb3c098cf0a656103a56b3f9a6dbf89c9caf4c6afab5b3d37",
+      "size": 2850816,
+      "notes": "Hitbox is now the real size: the area you can actually hit, 0.1 bigger than the body on every side like Bedrock uses (a standing player is 0.8 wide and 2 tall instead of 0.6 by 1.8). It turns red only when your crosshair is on that player and they are in your reach, like the crosshair Hit Helper, so red means your hit lands. Reach Display and the crosshair hit colour measure to the same hit area, so the longest hits read about 3.0. Players behind walls stay hidden and the bottom line stays whole on DirectX 11 and 12. Health Indicator hearts sit a little higher so the box never crosses them.",
+      "date": "2026-12-06T13:02:04.991Z"
+    },
     {
       "version": "2.0.6",
       "channel": "stable",
@@ -340,9 +352,9 @@
     }
   ],
   "launcher": {
-    "version": "2.0.6",
-    "url": "https://github.com/zvryyy/essential-client-updates/releases/download/launcher-2.0.6/Essential-Client-2.0.6.exe",
-    "sha256": "cbed0eb67f823f63282ae74beb17df009a04157006130a4e591204d7d11074ad",
-    "size": 112380238
+    "version": "2.0.7",
+    "url": "https://github.com/zvryyy/essential-client-updates/releases/download/launcher-2.0.7/Essential-Client-2.0.7.exe",
+    "sha256": "c9cfc2eca91209f870cfdce682284dcfe378a2b3568833f09ee39d4ee7929732",
+    "size": 112386890
   }
 }
