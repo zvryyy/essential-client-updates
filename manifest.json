@@ -1,7 +1,19 @@
 {
   "schema": 1,
-  "updated": "2026-12-07T09:22:10.054Z",
+  "updated": "2026-12-07T12:03:42.362Z",
   "builds": [
+    {
+      "version": "2.0.12",
+      "channel": "stable",
+      "mc": [
+        "*"
+      ],
+      "url": "https://raw.githubusercontent.com/zvryyy/essential-client-updates/main/builds/EssentialClient-2.0.12.dll",
+      "sha256": "4a26bd4950c24ee2f3ae165ab7034902c58ea76843b5b216f6122f25422531a5",
+      "size": 2872832,
+      "notes": "Your own name tag now shows exactly what the server shows other players, with Nick swapping only your name. The HUD, name tags, Spotify, chunk borders and busy servers use much less work every frame.",
+      "date": "2026-12-07T12:03:42.090Z"
+    },
     {
       "version": "2.0.11",
       "channel": "stable",
@@ -400,9 +412,9 @@
     }
   ],
   "launcher": {
-    "version": "2.0.11",
-    "url": "https://github.com/zvryyy/essential-client-updates/releases/download/launcher-2.0.11/Essential-Client-2.0.11.exe",
-    "sha256": "d4ed219a44213fdb885ba9514b9e624e0420f0d64b82631734a2fa452d06f555",
-    "size": 112373023
+    "version": "2.0.12",
+    "url": "https://github.com/zvryyy/essential-client-updates/releases/download/launcher-2.0.12/Essential-Client-2.0.12.exe",
+    "sha256": "012bb79075896b19f16bee277a8a758be0b12caa19df0200e800e47f86d22b7b",
+    "size": 112376442
   }
 }
