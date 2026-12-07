@@ -1,7 +1,19 @@
 {
   "schema": 1,
-  "updated": "2026-12-07T12:03:42.362Z",
+  "updated": "2026-12-07T16:58:47.629Z",
   "builds": [
+    {
+      "version": "2.0.13",
+      "channel": "stable",
+      "mc": [
+        "*"
+      ],
+      "url": "https://raw.githubusercontent.com/zvryyy/essential-client-updates/main/builds/EssentialClient-2.0.13.dll",
+      "sha256": "98382cb1597be45587fc3ff928c2aa0f7dbc724a1134522fb3713205858f815c",
+      "size": 2872832,
+      "notes": "The one-click FPS settings in the launcher now also turn off texel anti-aliasing, a Minecraft graphics setting that costs frames on weaker PCs. Undo puts it back.",
+      "date": "2026-12-07T16:58:47.237Z"
+    },
     {
       "version": "2.0.12",
       "channel": "stable",
@@ -412,9 +424,9 @@
     }
   ],
   "launcher": {
-    "version": "2.0.12",
-    "url": "https://github.com/zvryyy/essential-client-updates/releases/download/launcher-2.0.12/Essential-Client-2.0.12.exe",
-    "sha256": "012bb79075896b19f16bee277a8a758be0b12caa19df0200e800e47f86d22b7b",
-    "size": 112376442
+    "version": "2.0.13",
+    "url": "https://github.com/zvryyy/essential-client-updates/releases/download/launcher-2.0.13/Essential-Client-2.0.13.exe",
+    "sha256": "bf0c8f86fec68805b31a739107f5fafbc8bc845eb00759a7033e8b6de63eadf1",
+    "size": 112385447
   }
 }
