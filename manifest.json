@@ -1,7 +1,19 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T23:36:52.177Z",
+  "updated": "2026-12-07T09:22:10.054Z",
   "builds": [
+    {
+      "version": "2.0.11",
+      "channel": "stable",
+      "mc": [
+        "*"
+      ],
+      "url": "https://raw.githubusercontent.com/zvryyy/essential-client-updates/main/builds/EssentialClient-2.0.11.dll",
+      "sha256": "6a5c18992291f83f74495692b94dc4bd4dafd30b2aa3cbd6af3b10135899b3b9",
+      "size": 2861056,
+      "notes": "The hitbox now also shows its far edges wherever the player's body is not in front of them. The parts behind their head, chest, arms and legs stay hidden and follow where they look, looking up or down, and sneaking. Mobs and items keep the solid look.",
+      "date": "2026-12-07T09:22:09.610Z"
+    },
     {
       "version": "2.0.10",
       "channel": "stable",
@@ -388,9 +400,9 @@
     }
   ],
   "launcher": {
-    "version": "2.0.10",
-    "url": "https://github.com/zvryyy/essential-client-updates/releases/download/launcher-2.0.10/Essential-Client-2.0.10.exe",
-    "sha256": "38ef01f574b399741bafe7ecd44702fcf8b51dd07a13f1825fe2eb8cd0188027",
-    "size": 112372496
+    "version": "2.0.11",
+    "url": "https://github.com/zvryyy/essential-client-updates/releases/download/launcher-2.0.11/Essential-Client-2.0.11.exe",
+    "sha256": "d4ed219a44213fdb885ba9514b9e624e0420f0d64b82631734a2fa452d06f555",
+    "size": 112373023
   }
 }
