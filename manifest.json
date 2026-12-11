@@ -1,7 +1,31 @@
 {
   "schema": 1,
-  "updated": "2026-12-07T16:58:47.629Z",
+  "updated": "2026-12-11T20:35:05.392Z",
   "builds": [
+    {
+      "version": "2.1.1",
+      "channel": "stable",
+      "mc": [
+        "1.26.7*"
+      ],
+      "url": "https://raw.githubusercontent.com/zvryyy/essential-client-updates/main/builds/EssentialClient-2.1.1.dll",
+      "sha256": "2678e0f5d69c675d5594bb60cc4d573e39c862382a060dfcf7c75eecb1c32982",
+      "size": 2919936,
+      "notes": "Fog changes without a restart, No Render hides items, XP orbs and lightning, FPS cap fix",
+      "date": "2026-12-11T20:35:04.989Z"
+    },
+    {
+      "version": "2.1.0",
+      "channel": "stable",
+      "mc": [
+        "1.26.7*"
+      ],
+      "url": "https://raw.githubusercontent.com/zvryyy/essential-client-updates/main/builds/EssentialClient-2.1.0.dll",
+      "sha256": "e8d4e29537d45c18162f6d2d7653a7e3f62528be1fb9c7622093fced5505709a",
+      "size": 2912256,
+      "notes": "1.26.70 support, full tab list on servers, shulker preview, view model rotation, freelook, hitbox fix",
+      "date": "2026-12-09T20:52:52.818Z"
+    },
     {
       "version": "2.0.13",
       "channel": "stable",
@@ -424,9 +448,9 @@
     }
   ],
   "launcher": {
-    "version": "2.0.13",
-    "url": "https://github.com/zvryyy/essential-client-updates/releases/download/launcher-2.0.13/Essential-Client-2.0.13.exe",
-    "sha256": "bf0c8f86fec68805b31a739107f5fafbc8bc845eb00759a7033e8b6de63eadf1",
-    "size": 112385447
+    "version": "2.1.1",
+    "url": "https://github.com/zvryyy/essential-client-updates/releases/download/launcher-2.1.1/Essential-Client-2.1.1.exe",
+    "sha256": "d71723f516c3673885ca45422023a93268062fdecd630a600b993dde875245ad",
+    "size": 112406619
   }
 }
