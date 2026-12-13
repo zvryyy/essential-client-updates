@@ -1,7 +1,19 @@
 {
   "schema": 1,
-  "updated": "2026-12-11T20:35:05.392Z",
+  "updated": "2026-12-13T00:31:33.781Z",
   "builds": [
+    {
+      "version": "2.1.3",
+      "channel": "stable",
+      "mc": [
+        "*"
+      ],
+      "url": "https://raw.githubusercontent.com/zvryyy/essential-client-updates/main/builds/EssentialClient-2.1.3.dll",
+      "sha256": "a377c8afd826e8d3094a4e17ffe2601950654a5480c3c97add96d16b0ae97383",
+      "size": 3162624,
+      "notes": "Frame Generation that starts in game, exact hitboxes cut only by blocks, live CPS and FPS, FOV up to 150, client-drawn cosmetics, no resource pack, new launcher look, Premium EUR 14 lifetime",
+      "date": "2026-12-13T00:31:33.588Z"
+    },
     {
       "version": "2.1.1",
       "channel": "stable",
@@ -448,9 +460,9 @@
     }
   ],
   "launcher": {
-    "version": "2.1.1",
-    "url": "https://github.com/zvryyy/essential-client-updates/releases/download/launcher-2.1.1/Essential-Client-2.1.1.exe",
-    "sha256": "d71723f516c3673885ca45422023a93268062fdecd630a600b993dde875245ad",
-    "size": 112406619
+    "version": "2.1.3",
+    "url": "https://github.com/zvryyy/essential-client-updates/releases/download/launcher-2.1.3/Essential-Client-2.1.3.exe",
+    "sha256": "096cca8242c2cdfb64c49f001d9fb595d9f708974aff98e8fc0c45cee93d8e75",
+    "size": 112423546
   }
 }
