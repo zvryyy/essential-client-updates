@@ -1,7 +1,19 @@
 {
   "schema": 1,
-  "updated": "2026-12-13T02:28:45.496Z",
+  "updated": "2026-12-13T02:44:38.112Z",
   "builds": [
+    {
+      "version": "2.1.5",
+      "channel": "stable",
+      "mc": [
+        "*"
+      ],
+      "url": "https://raw.githubusercontent.com/zvryyy/essential-client-updates/main/builds/EssentialClient-2.1.5.dll",
+      "sha256": "395c15fb954736930fd9df3d702fe35aa33934181df2da21015a7a0c35feb7ea",
+      "size": 3160576,
+      "notes": "Armor HUD durability can show just the number left",
+      "date": "2026-12-13T02:44:37.887Z"
+    },
     {
       "version": "2.1.4",
       "channel": "stable",
@@ -472,9 +484,9 @@
     }
   ],
   "launcher": {
-    "version": "2.1.4",
-    "url": "https://github.com/zvryyy/essential-client-updates/releases/download/launcher-2.1.4/Essential-Client-2.1.4.exe",
-    "sha256": "2e40118e82c339329ac482c8cf4fdbb1eb1deda188a8d4c6b8aebce6d36b962c",
-    "size": 112422885
+    "version": "2.1.5",
+    "url": "https://github.com/zvryyy/essential-client-updates/releases/download/launcher-2.1.5/Essential-Client-2.1.5.exe",
+    "sha256": "a68fdab4044c1fdb2915d147617fbaadcb35a2b5d9439cd6c079d7864f1da756",
+    "size": 112423575
   }
 }
