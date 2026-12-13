@@ -1,7 +1,19 @@
 {
   "schema": 1,
-  "updated": "2026-12-13T02:44:38.112Z",
+  "updated": "2026-12-13T04:11:04.449Z",
   "builds": [
+    {
+      "version": "2.1.6",
+      "channel": "stable",
+      "mc": [
+        "*"
+      ],
+      "url": "https://raw.githubusercontent.com/zvryyy/essential-client-updates/main/builds/EssentialClient-2.1.6.dll",
+      "sha256": "0664dc14201ca7716ab0dce3d028f448c1cd65b98e3b55628c581a276450cd63",
+      "size": 3166208,
+      "notes": "Pick DirectX 11 or 12 in Settings",
+      "date": "2026-12-13T04:11:04.143Z"
+    },
     {
       "version": "2.1.5",
       "channel": "stable",
@@ -484,9 +496,9 @@
     }
   ],
   "launcher": {
-    "version": "2.1.5",
-    "url": "https://github.com/zvryyy/essential-client-updates/releases/download/launcher-2.1.5/Essential-Client-2.1.5.exe",
-    "sha256": "a68fdab4044c1fdb2915d147617fbaadcb35a2b5d9439cd6c079d7864f1da756",
-    "size": 112423575
+    "version": "2.1.6",
+    "url": "https://github.com/zvryyy/essential-client-updates/releases/download/launcher-2.1.6/Essential-Client-2.1.6.exe",
+    "sha256": "b91c22fea511c7ed410d5fc5f3311b5a62b6a386de698d00ce47b8050b859653",
+    "size": 112420139
   }
 }
