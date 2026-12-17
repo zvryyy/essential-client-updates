@@ -1,7 +1,19 @@
 {
   "schema": 1,
-  "updated": "2026-12-13T18:32:34.738Z",
+  "updated": "2026-12-17T16:06:09.360Z",
   "builds": [
+    {
+      "version": "2.3.0",
+      "channel": "stable",
+      "mc": [
+        "1.26.7*"
+      ],
+      "url": "https://raw.githubusercontent.com/zvryyy/essential-client-updates/main/builds/EssentialClient-2.3.0.dll",
+      "sha256": "f1b53ad90ec9aa922961746f4f9add4f2b05b2bd060f2d3cc3a6644f41ea9033",
+      "size": 3381760,
+      "notes": "Crash reports in client.log, Crosshair In Range Style, Culling on by default",
+      "date": "2026-12-17T16:06:09.163Z"
+    },
     {
       "version": "2.1.8",
       "channel": "stable",
@@ -520,9 +532,9 @@
     }
   ],
   "launcher": {
-    "version": "2.1.8",
-    "url": "https://github.com/zvryyy/essential-client-updates/releases/download/launcher-2.1.8/Essential-Client-2.1.8.exe",
-    "sha256": "10eaea8ef4d4d9d7dd10a0d451ab228cc45942d80f2de151f64b86ecad906849",
-    "size": 112434325
+    "version": "2.3.0",
+    "url": "https://github.com/zvryyy/essential-client-updates/releases/download/launcher-2.3.0/Essential-Client-2.3.0.exe",
+    "sha256": "55d967c5705ecafbb46beb18366d49f5761da0cc53a408509256ef3f46c0bf6d",
+    "size": 112565932
   }
 }
