@@ -1,7 +1,19 @@
 {
   "schema": 1,
-  "updated": "2026-12-17T16:06:09.360Z",
+  "updated": "2026-12-18T13:38:09.679Z",
   "builds": [
+    {
+      "version": "2.3.2",
+      "channel": "stable",
+      "mc": [
+        "1.26.7*"
+      ],
+      "url": "https://raw.githubusercontent.com/zvryyy/essential-client-updates/main/builds/EssentialClient-2.3.2.dll",
+      "sha256": "6fd6114ddb83382d7bbd1ec6958b092404c96966cc21d63509298f716b62fb69",
+      "size": 3404288,
+      "notes": "FPS Multiplier reports DirectX 11 it can't use straight away without resizing the window, one Toggle Key",
+      "date": "2026-12-18T13:38:09.517Z"
+    },
     {
       "version": "2.3.0",
       "channel": "stable",
@@ -532,9 +544,9 @@
     }
   ],
   "launcher": {
-    "version": "2.3.0",
-    "url": "https://github.com/zvryyy/essential-client-updates/releases/download/launcher-2.3.0/Essential-Client-2.3.0.exe",
-    "sha256": "55d967c5705ecafbb46beb18366d49f5761da0cc53a408509256ef3f46c0bf6d",
-    "size": 112565932
+    "version": "2.3.2",
+    "url": "https://github.com/zvryyy/essential-client-updates/releases/download/launcher-2.3.2/Essential-Client-2.3.2.exe",
+    "sha256": "6185618f723636779587a2c201c8628eeacbb5e0541a596a9cd2f3890d7acf59",
+    "size": 112571154
   }
 }
