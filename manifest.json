@@ -1,7 +1,20 @@
 {
   "schema": 1,
-  "updated": "2026-12-27T23:35:40.098Z",
+  "updated": "2026-12-28T11:34:24.522Z",
   "builds": [
+    {
+      "version": "3.0.2",
+      "displayVersion": "3.0.2",
+      "channel": "stable",
+      "mc": [
+        "*"
+      ],
+      "url": "https://raw.githubusercontent.com/zvryyy/essential-client-updates/main/builds/EssentialClient-3.0.2.dll",
+      "sha256": "668981a1b079299f7270a3147d0d5905485a9eb2f5919b66fd58072409562633",
+      "size": 3619840,
+      "notes": "Essential Client 3.0.2",
+      "date": "2026-12-28T11:34:24.404Z"
+    },
     {
       "version": "3.0.1",
       "displayVersion": "3.0.1",
@@ -570,9 +583,9 @@
     }
   ],
   "launcher": {
-    "version": "3.0.1",
-    "url": "https://github.com/zvryyy/essential-client-updates/releases/download/launcher-3.0.1/Essential-Client-3.0.1.exe",
-    "sha256": "6d4d8db5413c535d348cfaf2641fdf4642c50fda19dec141f1e5e69508ff0205",
-    "size": 112642843
+    "version": "3.0.2",
+    "url": "https://github.com/zvryyy/essential-client-updates/releases/download/launcher-3.0.2/Essential-Client-3.0.2.exe",
+    "sha256": "e1d63de9cac7882768f4c25a7030cbc58f5c01668dfd50313c8f83fee26f3be9",
+    "size": 112639295
   }
 }
