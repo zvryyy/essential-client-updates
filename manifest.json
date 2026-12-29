@@ -1,7 +1,20 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T09:53:51.687Z",
+  "updated": "2026-12-29T19:35:06.198Z",
   "builds": [
+    {
+      "version": "3.0.4",
+      "displayVersion": "3.0.4",
+      "channel": "stable",
+      "mc": [
+        "*"
+      ],
+      "url": "https://raw.githubusercontent.com/zvryyy/essential-client-updates/main/builds/EssentialClient-3.0.4.dll",
+      "sha256": "3a7da45b25049d02a7cce6e395ef1c71223407f5e8256a3d0b4c05b2d07f00f5",
+      "size": 3623936,
+      "notes": "Essential Client 3.0.4",
+      "date": "2026-12-29T19:35:06.195Z"
+    },
     {
       "version": "3.0.3",
       "displayVersion": "3.0.3",
