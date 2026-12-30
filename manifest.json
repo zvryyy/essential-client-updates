@@ -1,7 +1,19 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T19:35:06.198Z",
+  "updated": "2026-12-30T15:33:13.952Z",
   "builds": [
+    {
+      "version": "3.0.5",
+      "channel": "stable",
+      "mc": [
+        "*"
+      ],
+      "url": "https://raw.githubusercontent.com/zvryyy/essential-client-updates/main/builds/EssentialClient-3.0.5.dll",
+      "sha256": "743aee481f822d1085e220ebc107be5ca9594f11c3350ce133acf12b04cfbc5b",
+      "size": 3628032,
+      "notes": "Java hitboxes drive the hit helper, and a new debug menu.",
+      "date": "2026-12-30T15:33:13.950Z"
+    },
     {
       "version": "3.0.4",
       "displayVersion": "3.0.4",
